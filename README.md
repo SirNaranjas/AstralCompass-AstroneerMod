@@ -1,12 +1,16 @@
 # AstralCompass-AstroneerMod
 A lightweight HUD mod that adds a functional compass to Astroneer. Displays your current planet, real-time coordinates (X, Y, Z), and heading direction on screen. Toggle visibility anytime with the Z key. Built to help you navigate without getting lost.
 <img width="1919" height="1079" alt="Captura de pantalla 2026-06-04 111808" src="https://github.com/user-attachments/assets/3b04dfbb-64d0-49bd-8296-304e702bfb7d" />
- #FEATURES
+# FEATURES
 * Real-time player coordinates (X, Y, Z)
 * Current planet name display
 * Heading direction indicator
 * Toggle HUD visibility with the Z key
 * Clean, minimal overlay that doesn't clutter your screen
+
+
+https://github.com/user-attachments/assets/b347b620-8f17-44af-b113-1649f3a7ea26
+
 
 # HOW IT WORKS
 Once in-game, AstralCompass automatically displays a small HUD at the top of your screen showing your current planet, your exact position in the world, and the direction you are facing. Whether you are exploring caves, building a base, or navigating back to your shelter, the compass always keeps you oriented. Press Z at any time to show or hide the overlay without interrupting gameplay.
